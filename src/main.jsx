@@ -1,7 +1,7 @@
 import React from 'react'
 import { createRoot } from 'react-dom/client'
 import { Play,BookOpen,Headphones,Download,Mail,ShoppingBag,Search,Sparkles,Crown,BarChart3,Heart,Menu,Trophy,Bot,ShieldCheck,Flame,Gauge,ListMusic } from 'lucide-react'
-import { books, albums, quizQuestions } from './data/content'
+import { books, albums, quizQuestions } from './conteudo'
 import './estilo.css'
 
 function Header(){return <header className="header"><a href="#home" className="brand"><div className="brandIcon"><Play size={18} fill="white"/></div><strong>Missão<span>Flix</span></strong></a><nav><a href="#biblioteca">Biblioteca</a><a href="#universos">Universos</a><a href="#player">Player</a><a href="#quiz">Quiz</a><a href="#dashboard">Dashboard</a></nav><div className="actions"><button className="ghost">Entrar</button><button className="primary">Assinar</button><Menu className="mobileMenu"/></div></header>}
