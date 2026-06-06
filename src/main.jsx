@@ -3,7 +3,7 @@ import React, { useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { Play, BookOpen, Headphones, Download, Mail, ShoppingBag, Search, Sparkles, Crown, Trophy, HelpCircle, Bot, ShieldCheck, Menu, Lock, Settings, BarChart3, Upload, LogOut, Home, FileText } from 'lucide-react'
 import './estilo.css'
-
+ 
 const books = [
   { title:'Guerra Espiritual Desvendada', category:'Guerra Espiritual', description:'Jornada prática de 21 dias para discernimento, libertação e fortalecimento espiritual.', badge:'Capítulo 1 grátis', color:'purple' },
   { title:'Zênite x Cronos', category:'Tempo Divino', description:'Saia da escravidão do relógio e viva alinhado ao tempo divino.', badge:'PDF + Audiobook', color:'blue' },
