@@ -2,7 +2,7 @@
 import React, { useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { Play, BookOpen, Headphones, Download, Mail, ShoppingBag, Search, Sparkles, Crown, Trophy, HelpCircle, Bot, ShieldCheck, Menu, Lock, Settings, BarChart3, Upload, LogOut, Home, FileText } from 'lucide-react'
-import './style.css'
+import './estilo.css'
 
 const books = [
   { title:'Guerra Espiritual Desvendada', category:'Guerra Espiritual', description:'Jornada prática de 21 dias para discernimento, libertação e fortalecimento espiritual.', badge:'Capítulo 1 grátis', color:'purple' },
