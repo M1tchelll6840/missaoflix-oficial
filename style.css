@@ -57,3 +57,33 @@ progress{width:100%;height:7px;display:block;margin:12px 0 5px;accent-color:var(
 @media(max-width:700px){header{padding:0 2%;gap:1px}header button,#list{padding:7px}#language,#learn{padding:4px;font-size:12px;min-height:38px}.logo{font-size:19px}.logo svg{width:25px;margin-right:3px}#menu{padding:5px}header button svg{width:19px}#study{width:100%;max-width:100%;max-height:96dvh}.intro{width:100%}}
 @media(max-width:370px){.logo svg{display:none}header button,#list,#menu{padding:4px}.actions{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){#film video{animation:none;transition:none}}
+
+/* Mockup 3D: livro físico girando (capa, lombada, contracapa, páginas) */
+.rail{padding:30px 12px 40px}
+#results{padding-top:18px}
+.book3d{--depth:30px;position:relative;width:74%;margin:6px auto 4px;aspect-ratio:2/3;perspective:900px}
+.book{position:absolute;inset:0;transform-style:preserve-3d;animation:book-spin 14s linear infinite;animation-delay:var(--delay,0s);will-change:transform}
+@keyframes book-spin{from{transform:rotateY(-24deg)}to{transform:rotateY(336deg)}}
+.book3d:hover .book,.book3d:focus-within .book,article:focus-within .book{animation-play-state:paused}
+.face{position:absolute;backface-visibility:hidden;border-radius:3px 8px 8px 3px;overflow:hidden}
+.face.front,.face.back{inset:0;display:grid;place-content:center;justify-items:center;text-align:center;padding:12% 10%;background:radial-gradient(circle at 50% 82%,#ffc97688,transparent 38%),linear-gradient(150deg,#030813,var(--tone));outline:1px solid #ffdf9659;outline-offset:-9px;box-shadow:inset 6px 0 14px #0009,inset -2px 0 6px #fff2}
+.face.front{transform:translateZ(calc(var(--depth)/2))}
+.face.back{transform:rotateY(180deg) translateZ(calc(var(--depth)/2));background:linear-gradient(210deg,#030813,var(--tone));box-shadow:inset -6px 0 14px #0009}
+.cover-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cover-star{color:var(--g);font-size:42px;line-height:1;margin-bottom:16px}
+.cover-title{font:clamp(20px,1.9vw,34px)/1.15 Georgia,serif;color:#fffaf2}
+.cover-author{margin-top:16px;font:bold 11px Arial;letter-spacing:2.5px;text-transform:uppercase;color:var(--g)}
+.back-title{font:clamp(16px,1.4vw,24px)/1.25 Georgia,serif;color:#fffaf2}
+.back-brand{margin-top:18px;font:bold 10px Arial;letter-spacing:2.5px;text-transform:uppercase;color:var(--g)}
+.face.spine{top:0;bottom:0;left:0;width:var(--depth);transform:rotateY(-90deg) translateZ(calc(var(--depth)/2));background:linear-gradient(90deg,#000a,transparent 30%,#fff2 55%,transparent 80%),linear-gradient(180deg,var(--tone),#0a0a18);border-radius:2px;display:flex;align-items:center;justify-content:center}
+.spine-title{writing-mode:vertical-rl;transform:rotate(180deg);font:bold 10px Arial;letter-spacing:1.6px;text-transform:uppercase;color:#ffe9bd;white-space:nowrap;overflow:hidden;max-height:92%}
+.face.pages{top:1.5%;bottom:1.5%;right:2px;width:calc(var(--depth) - 4px);transform:rotateY(90deg) translateZ(calc(var(--depth)/2));background:repeating-linear-gradient(90deg,#f5ecd7 0 2px,#d9cba6 2px 3px);border-radius:1px}
+.face.page-top{left:2%;right:1%;top:2px;height:calc(var(--depth) - 4px);transform:rotateX(90deg) translateZ(calc(var(--depth)/2));background:repeating-linear-gradient(0deg,#f5ecd7 0 2px,#d9cba6 2px 3px);border-radius:1px}
+.book-shadow{position:absolute;left:8%;right:8%;bottom:-26px;height:22px;background:radial-gradient(ellipse at center,#000c,transparent 68%);filter:blur(3px);animation:shadow-pulse 14s linear infinite;animation-delay:var(--delay,0s)}
+@keyframes shadow-pulse{0%,100%{transform:scaleX(1);opacity:.9}25%,75%{transform:scaleX(.45);opacity:.55}50%{transform:scaleX(1);opacity:.9}}
+article .save{z-index:2}
+article h3{margin:14px 0 4px}
+.paused .book,.paused .book-shadow{animation:none}
+.paused .book{transform:rotateY(-24deg)}
+@media(max-width:700px){.book3d{--depth:22px;width:70%}}
+@media(prefers-reduced-motion:reduce){.book,.book-shadow{animation:none!important}.book{transform:rotateY(-24deg)}}

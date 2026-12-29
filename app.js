@@ -10,10 +10,28 @@ function node(tag,parent,txt='',cls=''){
 let saved=[]
 try{saved=JSON.parse(localStorage.missao||'[]')}catch{}
 const key=o=>JSON.stringify([o.titulo,o.formato])
+let bookSeq=0
+const tones=['#682438','#275268','#7a4a1f','#3d2c63','#14532d','#771c37','#1e3a5f','#5b3413']
 function card(o,parent){
  const a=node('article',parent)
- if(o.capa){const img=node('img',a,'','cover');img.alt=o.titulo;img.loading='lazy';img.src=o.capa}
- else node('div',a,o.titulo,'cover').style.setProperty('--tone',o.tone||'#682438')
+ const tone=o.tone||tones[[...o.titulo].reduce((s,c)=>s+c.charCodeAt(0),0)%tones.length]
+ const stage=node('div',a,'','book3d')
+ stage.style.setProperty('--tone',tone)
+ stage.style.setProperty('--delay',(-(bookSeq++%9)*1.7)+'s')
+ stage.setAttribute('role','img')
+ stage.setAttribute('aria-label',o.titulo)
+ const book=node('div',stage,'','book')
+ const front=node('div',book,'','face front')
+ if(o.capa){const img=node('img',front,'','cover-img');img.alt='';img.loading='lazy';img.src=o.capa}
+ else{node('span',front,'✧','cover-star');node('span',front,o.titulo,'cover-title');node('span',front,'Michel Freitas','cover-author')}
+ const back=node('div',book,'','face back')
+ node('span',back,o.titulo,'back-title')
+ node('span',back,'MF Publicações','back-brand')
+ const spine=node('div',book,'','face spine')
+ node('span',spine,o.titulo,'spine-title')
+ node('div',book,'','face pages')
+ node('div',book,'','face page-top')
+ node('div',stage,'','book-shadow')
  const btn=node('button',a,'','save')
  btn.innerHTML='<svg><use href="#save"/></svg>'
  btn.dataset.key=key(o)
