@@ -1,0 +1,26 @@
+MISSÃOFLIX • MF PUBLICAÇÕES
+Site estático sem instalação de dependências, servidor de dados ou etapa de compilação.
+
+1. CONFERIR
+Extraia o ZIP e abra index.html. Para testar o armazenamento e a reprodução como em produção, abra um terminal na pasta e rode
+python -m http.server 8000 --bind 127.0.0.1
+Abra http://127.0.0.1:8000/ no navegador. Para encerrar, pressione Ctrl+C.
+Catálogo real MF já cadastrado em catalogo.js (23 produtos, preços e checkouts Kiwify conferidos em 29/12/2026). Cada obra tem lição gratuita de apresentação e conteúdo completo com cadeado (plataforma externa). Os 30 devocionais dos planos e suas narrações sintéticas (meSpeak) são demonstrativos, a substituir pelo conteúdo real. Revise as citações bíblicas e direitos de uso da edição escolhida antes de publicar oficialmente.
+
+2. CADASTRAR
+Abra catalogo.js em editor de texto UTF-8. Altere autor e bio. Dentro de obras há uma ficha pronta. Remova as duas linhas delimitadoras do comentário /* e */. Preencha os valores entre aspas. Para adicionar livros, copie a ficha inteira de { até }, incluindo a vírgula. Use aspas simples como pontuação dentro de textos ou escape as aspas duplas com barra invertida. Para parágrafos use \n. Mantenha os identificadores e a ordem dos capítulos após publicar para preservar o progresso.
+• formato aceita E-book ou Audiobook. Use o mesmo id nos dois formatos para compartilhar progresso de uma obra. Mantenha os mesmos capítulos. Na tela Aprender vale a última ficha desse id. O botão do cartão abre o formato escolhido.
+• preco é um texto com moeda. Vazio oculta o preço. checkout recebe a URL HTTPS pública de compra. Sem link válido não há botão de pagamento. Confira o destino de cada compra. Preencha maisOuvidos apenas com dados reais.
+• capa é o caminho relativo da imagem (vertical 2:3 ou áudio quadrada). Para a primeira lição use arquivos públicos locais, por exemplo audio/primeira.mp3 e videos/aula.mp4. Campo video vazio oculta o player. Coloque os arquivos nas respectivas pastas. Use caminhos relativos, sem barra inicial. Revise o texto e preencha duas ou três perguntas. Para traduções futuras, dentro de traducoes adicione ES e EN com os mesmos campos da lição traduzidos. O conteúdo padrão permanece em português.
+• Só a primeira lição é pública. Para as demais cadastre apenas os títulos. Não coloque textos ou mídias privados no repositório. A plataforma externa deve validar a compra e entregar os capítulos protegidos. O site não verifica pagamentos nem libera arquivos automaticamente. O registro de conclusão externa é autodeclarado e não comprova compra. Certificados PNG são pessoais, sem autenticação. Em aparelhos sem compartilhamento de arquivos, baixe a imagem para enviar.
+• Se obras ficar vazio, aparecem produtos de demonstração (não publicar assim). leituras.js contém os 30 devocionais compartilhados pelos planos. Substitua os MP3 correspondentes ao editar os textos. Mantenha as 30 entradas. A leitura do dia muda à meia-noite local. Cada plano libera uma ação por dia, respeita pausas e oferece revisão a cada sete ações. A sequência é comum aos estudos, conta dias distintos e preserva a melhor marca.
+• cena-0/1/2.webp já são as 3 imagens originais do Michel (em pé, poltrona, joelhos). Confira leitura.mp4 no celular e troque se o rosto/identidade não estiver fiel; ele por um vídeo horizontal sem som, pois ele cobre a primeira foto e ilustra a primeira leitura de exemplo. Se a reprodução for bloqueada, aparece a foto.
+• Confira Aprender, busca, favoritos, seleção de idioma, pausa e links antes de divulgar. Comunidade permanece desativada.
+
+3. PRIVACIDADE
+Rodapé > Admin local permite ler e exportar respostas como JSON e apagar estudos e respostas somente no perfil atual do navegador. Não há conta, login, coleta central, sincronização, rastreadores ou envio de respostas. Os textos podem revelar informações religiosas sensíveis. Quem usa o mesmo perfil pode vê-los. Proteja os arquivos exportados e não os publique. O nome do certificado é usado em memória. O compartilhamento é iniciado pelo usuário e não inclui respostas. Em outro aparelho, domínio ou navegador o progresso não acompanha o leitor. Limpar os dados do site apaga o histórico. O navegador pode bloquear o armazenamento em modo privado. A hospedagem e a plataforma de venda têm suas próprias políticas. Revise as obrigações de privacidade aplicáveis antes do lançamento.
+
+4. PUBLICAR
+GitHub Pages — extraia o ZIP e envie os arquivos com index.html na raiz do repositório. Em Settings > Pages escolha Deploy from a branch, main e /(root). Salve. Não envie o ZIP como único arquivo.
+Cloudflare Pages — use Direct Upload em Workers & Pages e escolha a pasta extraída com index.html na raiz. Para integração Git, use um projeto sem framework e publique a raiz sem compilação.
+Outras hospedagens — copie todos os arquivos para a pasta pública com HTTPS. Não são necessários arquivos de ambiente, senhas nem chaves.

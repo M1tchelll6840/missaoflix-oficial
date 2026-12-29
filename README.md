@@ -1,22 +1,5 @@
-# MissãoFlix Oficial
+# MissãoFlix
 
-Projeto inicial da MissãoFlix em Vite + React.
+Plataforma cristã da MF Publicações: e-books, audiobooks, trilhas de aprendizagem e planos devocionais.
 
-## Inclui
-
-- Home cinematográfica
-- Biblioteca de livros
-- Universos: Black Green Kids e Neon Grace
-- Player de audiobook
-- Quiz Bíblico / Show do Cristão
-- Dashboard inicial
-- Newsletter
-- Blocos para MissãoAI, Premium, Analytics e MissãoStore
-
-## Vercel
-
-- Framework Preset: Vite
-- Build Command: npm run build
-- Output Directory: dist
-- Install Command: npm install
-- Root Directory: ./
+Site estático. Para publicar: GitHub Pages a partir da branch `main`, pasta raiz.

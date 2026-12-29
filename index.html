@@ -1,1 +1,41 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><title>MissãoFlix — Fé, Conhecimento e Propósito</title><meta name="description" content="Plataforma cristã digital com livros, audiobooks, álbuns, missões, quiz bíblico e dashboard inteligente."/></head><body><div id="root"></div><script type="module" src="/src/main.jsx"></script></body></html>
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MissãoFlix | MF Publicações</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></symbol>
+<symbol id="audio" viewBox="0 0 24 24"><path d="M3 16v-4a9 9 0 0 1 18 0v4M3 14h4v7H5q-2 0-2-2zM21 14h-4v7h2q2 0 2-2z"/></symbol>
+<symbol id="save" viewBox="0 0 24 24"><path d="M5 3h14v18l-7-5-7 5z"/></symbol>
+</svg>
+<div id="film"><img data-cena="0" alt="" fetchpriority="high"><img data-cena="1" alt=""><img data-cena="2" alt=""></div>
+<header>
+<a class="logo" href="#inicio"><svg viewBox="0 0 44 40"><path d="M22 1v18M16 7h12M22 31Q17 19 6 16v14q9 0 16 5 7-5 16-5V16Q27 19 22 31ZM2 21v13q12 0 20 4 8-4 20-4V21" stroke-width="2.3"/></svg>Missão<b>Flix</b></a>
+<nav><a href="#inicio">Início</a><a href="#ebooks">E-books</a><a href="#audiobooks">Audiobooks</a><a href="#autor">O autor</a></nav>
+<button id="learn">Aprender</button><select aria-label="Idiomas" id="language"><option>PT</option><option>ES</option><option>EN</option></select>
+<button aria-label="Pesquisar" id="search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.6"/><path d="m16 16 6 6"/></svg></button>
+<button id="list" aria-label="Minha lista"><svg><use href="#save"/></svg><span>Minha lista</span></button>
+<button id="menu" aria-label="Menu">☰</button>
+</header>
+<main>
+<section id="inicio">
+<div class="intro">
+<small>MF Publicações</small>
+<h1>Palavras que<br><em>fortalecem a fé.</em></h1>
+<p>E-books e audiobooks cristãos para aprofundar sua relação com Deus e transformar o seu dia a dia.</p>
+<div class="actions"><a href="#ebooks" class="gold"><svg><use href="#book"/></svg>Explorar e-books</a><a href="#audiobooks"><svg><use href="#audio"/></svg>Audiobooks</a></div>
+</div>
+<div class="bottom"><a href="#catalogo"><svg viewBox="0 0 24 32"><rect x="4" y="1" width="16" height="28" rx="8"/><path d="M12 7v6"/></svg>Role para explorar</a><div id="scenes"><strong>01</strong><i></i><i></i><i></i>03<button id="pause" aria-label="Pausar movimento">Ⅱ</button></div></div>
+</section>
+<div id="catalogo">
+<section id="ebooks"><small id="label">Catálogo</small><div id="filters"></div></section>
+<section id="audiobooks"></section>
+<section id="popular"></section>
+</div>
+<section id="autor"><div><small>Sobre o autor</small><h2>Michel</h2><p id="bio"></p></div></section>
+<section id="final"><small>MissãoFlix</small><h2>Reserve um momento<br><em>para a sua fé.</em></h2><a class="gold" href="#catalogo">Explorar o catálogo →</a></section>
+</main>
+<footer><b>MissãoFlix</b><a href="#ebooks">E-books</a><a href="#audiobooks">Audiobooks</a><a href="#autor">O autor</a><a href="#inicio">Voltar ao topo ↑</a><span>© MF Publicações</span><button id="admin">Admin local</button></footer>
+<dialog><button id="close" aria-label="Fechar">×</button><h2></h2><input type="search" placeholder="Buscar título ou tema" aria-label="Buscar título ou tema"><div id="results"></div></dialog>
+<script src="midia.js"></script><script>document.querySelectorAll("[data-cena]").forEach((e,i)=>e.src=window.MIDIA.cenas[i])</script><script src="idiomas.js"></script><script src="leituras.js"></script><script src="catalogo.js"></script><script src="app.js"></script>
+<script src="ilustracoes.js"></script><dialog id="study" aria-labelledby="studyTitle"></dialog><script src="estudos.js"></script></body></html>
