@@ -22,7 +22,7 @@ function card(o,parent){
  stage.setAttribute('aria-label',o.titulo)
  const book=node('div',stage,'','book')
  const front=node('div',book,'','face front')
- if(o.capa){const img=node('img',front,'','cover-img');img.alt='';img.loading='lazy';img.src=o.capa}
+ if(o.capa){const img=node('img',front,'','cover-img');img.alt='';img.loading='lazy';img.src=(window.CAPAS&&window.CAPAS[o.id])||o.capa}
  else{node('span',front,'✧','cover-star');node('span',front,o.titulo,'cover-title');node('span',front,'Michel Freitas','cover-author')}
  const back=node('div',book,'','face back')
  node('span',back,o.titulo,'back-title')

@@ -9,7 +9,7 @@ const obras = [
   "titulo": "A Anatomia do Pecado",
   "tema": "Vida cristã",
   "formato": "E-book",
-  "capa": "",
+  "capa": "capas/a-anatomia-do-pecado.webp",
   "preco": "R$ 24,90",
   "checkout": "https://pay.kiwify.com.br/zNCxCUE",
   "capitulos": [
@@ -43,7 +43,7 @@ const obras = [
   "titulo": "A Anatomia do Pecado",
   "tema": "Vida cristã",
   "formato": "Audiobook",
-  "capa": "",
+  "capa": "capas/a-anatomia-do-pecado.webp",
   "preco": "R$ 24,90",
   "checkout": "https://pay.kiwify.com.br/mGF53Xq",
   "capitulos": [
@@ -77,7 +77,7 @@ const obras = [
   "titulo": "Rosa do Deserto — Guia Completo",
   "tema": "Cultivo",
   "formato": "E-book",
-  "capa": "",
+  "capa": "capas/rosa-do-deserto-guia-completo.webp",
   "preco": "R$ 24,90",
   "checkout": "https://pay.kiwify.com.br/bRUn32b",
   "capitulos": [
@@ -111,7 +111,7 @@ const obras = [
   "titulo": "Guerra Espiritual Desvendada",
   "tema": "Guerra espiritual",
   "formato": "E-book",
-  "capa": "",
+  "capa": "capas/guerra-espiritual-desvendada.webp",
   "preco": "R$ 49,90",
   "checkout": "https://pay.kiwify.com.br/JUIZsTE",
   "capitulos": [
@@ -145,7 +145,7 @@ const obras = [
   "titulo": "Os Dons que a Igreja Deixou para Trás",
   "tema": "Dons do Espírito",
   "formato": "E-book",
-  "capa": "",
+  "capa": "capas/os-dons-que-a-igreja-deixou-para-tras.webp",
   "preco": "R$ 44,90",
   "checkout": "https://pay.kiwify.com.br/9BFvmZp",
   "capitulos": [
@@ -179,7 +179,7 @@ const obras = [
   "titulo": "Deus Não É o Vilão",
   "tema": "Fé e provações",
   "formato": "E-book",
-  "capa": "",
+  "capa": "capas/deus-nao-e-o-vilao.webp",
   "preco": "R$ 39,90",
   "checkout": "https://pay.kiwify.com.br/kSUzqsf",
   "capitulos": [
@@ -213,7 +213,7 @@ const obras = [
   "titulo": "Deus Não É o Vilão",
   "tema": "Fé e provações",
   "formato": "Audiobook",
-  "capa": "",
+  "capa": "capas/deus-nao-e-o-vilao.webp",
   "preco": "R$ 39,90",
   "checkout": "https://pay.kiwify.com.br/U7G1Q94",
   "capitulos": [
@@ -247,7 +247,7 @@ const obras = [
   "titulo": "Quem Vai Orar pelo Brasil?",
   "tema": "Oração",
   "formato": "E-book",
-  "capa": "",
+  "capa": "capas/quem-vai-orar-pelo-brasil.webp",
   "preco": "R$ 39,90",
   "checkout": "https://pay.kiwify.com.br/h6uZJfN",
   "capitulos": [
@@ -315,7 +315,7 @@ const obras = [
   "titulo": "Os Improváveis de Deus",
   "tema": "Chamado",
   "formato": "E-book",
-  "capa": "",
+  "capa": "capas/os-improvaveis-de-deus.webp",
   "preco": "R$ 59,90",
   "checkout": "https://pay.kiwify.com.br/izR3sQx",
   "capitulos": [
@@ -349,7 +349,7 @@ const obras = [
   "titulo": "Os Improváveis de Deus",
   "tema": "Chamado",
   "formato": "Audiobook",
-  "capa": "",
+  "capa": "capas/os-improvaveis-de-deus.webp",
   "preco": "R$ 59,90",
   "checkout": "https://pay.kiwify.com.br/pXA1HeC",
   "capitulos": [
@@ -383,7 +383,7 @@ const obras = [
   "titulo": "Como Destruir um Casamento",
   "tema": "Família",
   "formato": "E-book",
-  "capa": "",
+  "capa": "capas/como-destruir-um-casamento.webp",
   "preco": "R$ 34,90",
   "checkout": "https://pay.kiwify.com.br/jQQ2xI9",
   "capitulos": [
@@ -417,7 +417,7 @@ const obras = [
   "titulo": "Como Destruir um Casamento",
   "tema": "Família",
   "formato": "Audiobook",
-  "capa": "",
+  "capa": "capas/como-destruir-um-casamento.webp",
   "preco": "R$ 34,90",
   "checkout": "https://pay.kiwify.com.br/kvHPX6L",
   "capitulos": [
@@ -451,7 +451,7 @@ const obras = [
   "titulo": "Quebrando as Correntes do Controle",
   "tema": "Libertação",
   "formato": "E-book",
-  "capa": "",
+  "capa": "capas/quebrando-as-correntes-do-controle.webp",
   "preco": "R$ 34,90",
   "checkout": "https://pay.kiwify.com.br/UhSixne",
   "capitulos": [
@@ -485,7 +485,7 @@ const obras = [
   "titulo": "Quebrando as Correntes do Controle",
   "tema": "Libertação",
   "formato": "Audiobook",
-  "capa": "",
+  "capa": "capas/quebrando-as-correntes-do-controle.webp",
   "preco": "R$ 34,90",
   "checkout": "https://pay.kiwify.com.br/cmDBrxK",
   "capitulos": [
@@ -519,7 +519,7 @@ const obras = [
   "titulo": "Zacarias — Volta para Deus",
   "tema": "Estudo bíblico",
   "formato": "E-book",
-  "capa": "",
+  "capa": "capas/zacarias-volta-para-deus.webp",
   "preco": "R$ 34,90",
   "checkout": "https://pay.kiwify.com.br/YmIuRNo",
   "capitulos": [
@@ -553,7 +553,7 @@ const obras = [
   "titulo": "Zacarias — Volta para Deus",
   "tema": "Estudo bíblico",
   "formato": "Audiobook",
-  "capa": "",
+  "capa": "capas/zacarias-volta-para-deus.webp",
   "preco": "R$ 34,90",
   "checkout": "https://pay.kiwify.com.br/eSRifxx",
   "capitulos": [
@@ -587,7 +587,7 @@ const obras = [
   "titulo": "Cura Já Conquistada",
   "tema": "Cura",
   "formato": "E-book",
-  "capa": "",
+  "capa": "capas/cura-ja-conquistada.webp",
   "preco": "R$ 34,90",
   "checkout": "https://pay.kiwify.com.br/CcKi1Be",
   "capitulos": [
@@ -621,7 +621,7 @@ const obras = [
   "titulo": "Cura Já Conquistada",
   "tema": "Cura",
   "formato": "Audiobook",
-  "capa": "",
+  "capa": "capas/cura-ja-conquistada.webp",
   "preco": "R$ 34,90",
   "checkout": "https://pay.kiwify.com.br/GXPqEGl",
   "capitulos": [
@@ -655,7 +655,7 @@ const obras = [
   "titulo": "Zênite X Cronos",
   "tema": "Tempo e propósito",
   "formato": "E-book",
-  "capa": "",
+  "capa": "capas/zenite-x-cronos.webp",
   "preco": "R$ 29,90",
   "checkout": "https://pay.kiwify.com.br/Xt6OPxP",
   "capitulos": [
@@ -689,7 +689,7 @@ const obras = [
   "titulo": "Zênite X Cronos",
   "tema": "Tempo e propósito",
   "formato": "Audiobook",
-  "capa": "",
+  "capa": "capas/zenite-x-cronos.webp",
   "preco": "R$ 29,90",
   "checkout": "https://pay.kiwify.com.br/cuIZlih",
   "capitulos": [
@@ -723,7 +723,7 @@ const obras = [
   "titulo": "Jornada dos Gigantes — Trilogia Completa",
   "tema": "Fé e superação",
   "formato": "E-book",
-  "capa": "",
+  "capa": "capas/jornada-dos-gigantes-trilogia-completa.webp",
   "preco": "R$ 59,90",
   "checkout": "https://pay.kiwify.com.br/9RGtZMR",
   "capitulos": [
